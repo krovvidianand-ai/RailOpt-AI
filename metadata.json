@@ -1,0 +1,8 @@
+{
+  "name": "RAILOPT AI",
+  "description": "Intelligent Railway Block Planning & Asset Availability Platform for Indian Railways (SIH26027)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
